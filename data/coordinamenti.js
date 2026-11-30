@@ -20,7 +20,7 @@
    - assemblea   data dell'Assemblea già convocata (AAAA-MM-GG)
    ========================================================== */
 window.RP_COORDINAMENTI = {
-  aggiornato: "2026-11-19",
+  aggiornato: "2026-11-27",
   elenco: [
     { id: "lombardia", livello: "R", nome: "Lombardia", geo: "Lombardia", stato: "eletto", eletto: "2026-11-02",
       coordinatore: { nome: "Pietro", cognome: "Rubino", ruolo: "Coordinatore", foto: "assets/coordinatori/lombardia.jpg" } },
@@ -53,10 +53,11 @@ window.RP_COORDINAMENTI = {
 
     { id: "milano", livello: "C", nome: "Città di Milano", geo: "Milano", lat: 45.4642, lon: 9.19, stato: "eletto", eletto: "2026-10-15",
       coordinatore: { nome: "Lorenzo", cognome: "Bruschi", ruolo: "Coordinatore", foto: "assets/coordinatori/milano.jpg" } },
-    { id: "bologna", livello: "C", nome: "Bologna", geo: "Bologna", lat: 44.4949, lon: 11.3426, stato: "convocata", assemblea: "2026-11-26" },
+    { id: "bologna", livello: "C", nome: "Bologna", geo: "Bologna", lat: 44.4949, lon: 11.3426, stato: "eletto", eletto: "2026-11-26",
+      coordinatore: { nome: "Giuseppe Maria", cognome: "Casadei", ruolo: "Coordinatore" } },
     { id: "saronno", livello: "C", nome: "Saronno", geo: "Saronno", lat: 45.6253, lon: 9.037, stato: "eletto", eletto: "2026-10-15",
       coordinatore: { nome: "Lorena", cognome: "Ciapparelli", ruolo: "Coordinatrice", foto: "assets/coordinatori/saronno.jpg" } },
     { id: "novate-milanese", livello: "C", nome: "Novate Milanese", geo: "Novate Milanese", lat: 45.532, lon: 9.134, stato: "eletto", eletto: "2026-11-17",
-      coordinatore: { nome: "Luigi", cognome: "Zucchelli", ruolo: "Coordinatore" } }
+      coordinatore: { nome: "Luigi", cognome: "Zucchelli", ruolo: "Coordinatore", foto: "assets/coordinatori/novate-milanese.jpg" } }
   ]
 };
