@@ -54,7 +54,7 @@ window.RP_COORDINAMENTI = {
     { id: "milano", livello: "C", nome: "Città di Milano", geo: "Milano", lat: 45.4642, lon: 9.19, stato: "eletto", eletto: "2026-10-15",
       coordinatore: { nome: "Lorenzo", cognome: "Bruschi", ruolo: "Coordinatore", foto: "assets/coordinatori/milano.jpg" } },
     { id: "bologna", livello: "C", nome: "Bologna", geo: "Bologna", lat: 44.4949, lon: 11.3426, stato: "eletto", eletto: "2026-11-26",
-      coordinatore: { nome: "Giuseppe Maria", cognome: "Casadei", ruolo: "Coordinatore" } },
+      coordinatore: { nome: "Giuseppe Maria", cognome: "Casadei", ruolo: "Coordinatore", foto: "assets/coordinatori/bologna.jpg" } },
     { id: "saronno", livello: "C", nome: "Saronno", geo: "Saronno", lat: 45.6253, lon: 9.037, stato: "eletto", eletto: "2026-10-15",
       coordinatore: { nome: "Lorena", cognome: "Ciapparelli", ruolo: "Coordinatrice", foto: "assets/coordinatori/saronno.jpg" } },
     { id: "novate-milanese", livello: "C", nome: "Novate Milanese", geo: "Novate Milanese", lat: 45.532, lon: 9.134, stato: "eletto", eletto: "2026-11-17",
