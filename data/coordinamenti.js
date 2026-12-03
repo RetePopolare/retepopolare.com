@@ -20,7 +20,7 @@
    - assemblea   data dell'Assemblea già convocata (AAAA-MM-GG)
    ========================================================== */
 window.RP_COORDINAMENTI = {
-  aggiornato: "2026-11-27",
+  aggiornato: "2026-12-03",
   elenco: [
     { id: "lombardia", livello: "R", nome: "Lombardia", geo: "Lombardia", stato: "eletto", eletto: "2026-11-02",
       coordinatore: { nome: "Pietro", cognome: "Rubino", ruolo: "Coordinatore", foto: "assets/coordinatori/lombardia.jpg" } },
@@ -38,10 +38,10 @@ window.RP_COORDINAMENTI = {
 
     { id: "milano-provincia", livello: "P", nome: "Provincia di Milano", geo: "Milano", stato: "eletto", eletto: "2026-11-12",
       coordinatore: { nome: "Tiziano", cognome: "De Luca", ruolo: "Coordinatore", foto: "assets/coordinatori/milano-provincia.jpg" } },
-    { id: "varese", livello: "P", nome: "Varese", geo: "Varese", stato: "eletto", eletto: "2026-10-13",
-      coordinatore: { nome: "Eugenio", cognome: "Rossotti", ruolo: "Coordinatore", foto: "assets/coordinatori/varese.jpg" } },
     { id: "monza-brianza", livello: "P", nome: "Monza e Brianza", geo: "Monza e della Brianza", stato: "eletto", eletto: "2026-10-19",
       coordinatore: { nome: "Adriano", cognome: "Corigliano", ruolo: "Coordinatore", foto: "assets/coordinatori/monza-brianza.jpg" } },
+    { id: "varese", livello: "P", nome: "Varese", geo: "Varese", stato: "eletto", eletto: "2026-10-13",
+      coordinatore: { nome: "Eugenio", cognome: "Rossotti", ruolo: "Coordinatore", foto: "assets/coordinatori/varese.jpg" } },
     { id: "padova", livello: "P", nome: "Padova", geo: "Padova", stato: "eletto", eletto: "2026-11-04",
       coordinatore: { nome: "Matteo", cognome: "Daverio", ruolo: "Coordinatore", foto: "assets/coordinatori/padova.jpg" } },
     { id: "bergamo", livello: "P", nome: "Bergamo", geo: "Bergamo", stato: "eletto", eletto: "2026-11-06",
