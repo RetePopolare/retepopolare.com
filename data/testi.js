@@ -17,6 +17,13 @@
    ========================================================== */
 window.RP_TESTI = [
   {
+    data: "2026-12-02", tipo: "Articolo",
+    titolo: "Inverno demografico, non si presenta il conto a chi costruisce il futuro",
+    autore: "Filippo Campiotti", fonte: "Il Riformista",
+    sintesi: "Dal 1° gennaio finisce l'esonero contributivo per le madri lavoratrici con tre o più figli: perché un bonus non vale un impegno e che cosa propone Rete Popolare perché nessuna riceva meno di oggi.",
+    link: "https://www.ilriformista.it/giorgia-meloni-taglia-soldi-alle-mamme-1700-euro-lanno-il-governo-della-natalita-era-uno-slogan-540923/"
+  },
+  {
     data: "2026-11-27", tipo: "Articolo",
     titolo: "E gli adulti cosa hanno da dire ai giovani?",
     autore: "Massimiliano Bombonati", fonte: "Tempi",
