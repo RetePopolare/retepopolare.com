@@ -21,7 +21,7 @@ window.RP_EVENTI = [
   {
     data: "2026-12-01", ora: "20:45",
     titolo: "Crescere insieme. Giovani, adulti e mondo digitale",
-    sottotitolo: "Un incontro pubblico sul disagio giovanile, sulla responsabilità educativa degli adulti e sull'educazione digitale.",
+    sottotitolo: "Un incontro pubblico sul disagio giovanile, sulla responsabilità educativa degli adulti e sull'educazione digitale. Ne ha scritto ilSaronno il 28 novembre.",
     territorio: "Saronno",
     luogo: "Auditorium Aldo Moro, viale Santuario 13, Saronno",
     relatori: [
