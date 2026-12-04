@@ -40,6 +40,8 @@ window.RP_EVENTI = [
     ],
     immagine: "assets/eventi/2026-12-01-saronno.jpg",
     iscrizione: "https://docs.google.com/forms/d/e/1FAIpQLSfyTZSHg6xwxeVz_pekPNMRrbBSjJwzToASUicMYHApRFVeoQ/viewform"
+,
+    video: "https://www.youtube.com/watch?v=Ks1vmf0U_mI"
   },
   {
     data: "2026-11-24", ora: "21:00",

@@ -5,6 +5,7 @@
    senza, il riquadro mostra solo il titolo). In alto i più recenti.
    ========================================================== */
 window.RP_VIDEO = [
+  { id: "Ks1vmf0U_mI", data: "2026-12-03", titolo: "Crescere insieme. Giovani, adulti e mondo digitale — L'incontro di Rete Popolare a Saronno" },
   { id: "PyXTLDoXdtA", data: "2026-11-25", titolo: "Abbiamo ancora qualcosa da dirvi? — Un dialogo sui fatti di Milano del 17 ottobre" },
   { id: "8Ofl4jp-sE4", data: "2026-11-17", titolo: "Fine vita: la libertà e il limite — Rete Popolare Liguria incontra Valentina Castaldini" },
   { id: "TCm55iOZ3uA", data: "2026-11-05", titolo: "Ucraina: difendere la vita, custodire la speranza" },
