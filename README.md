@@ -30,6 +30,15 @@ Dal 23/11/2026 in home si vedono solo i prossimi appuntamenti: gli eventi passat
 
 `pubblica: false` tiene un evento nascosto finché non lo si vuole pubblicare.
 
+### Dopo l'evento: «Com'è andata» (dal 4/12/2026)
+
+A evento passato, nella sua scheda si possono aggiungere:
+- `foto`: da 1 a 4 foto in `assets/eventi/foto/` (jpg, 960 px di larghezza), che compaiono sotto «Com'è andata»; fra gli eventi passati la copertina resta la locandina;
+- `stampa`: gli articoli usciti, `[{ fonte, data, titolo, link }]`, con link cliccabili;
+- `video`: la registrazione, come prima.
+
+Regola di Bombo per le foto: relatori, tavolo, sala d'insieme; mai primi piani del pubblico né minori riconoscibili.
+
 Regola del 23/11/2026: in home, sotto «Gli eventi passati», compaiono solo i due più recenti; tutti gli altri si vedono con i bottoni «Tutti» o dell'anno. Non c'è niente da fare a mano: il sito sceglie da solo in base alla data.
 
 ## Regola per i link (dal 19/11/2026)

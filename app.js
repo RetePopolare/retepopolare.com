@@ -257,6 +257,27 @@
     return '<div class="gen"><img src="assets/img/logo-rp.png" alt=""><span class="k">' + esc(e.territorio || "Rete Popolare") + '</span>' +
       '<span class="t">' + esc(words.slice(0, half).join(" ")) + " <b>" + esc(words.slice(half).join(" ")) + '</b></span><span class="d">' + esc(dShort(e.data)) + "</span></div>";
   }
+  /* «Com'è andata» (regola di Bombo del 4/12/2026): foto e stampa nella scheda dell'evento passato */
+  function afterLabel(e) {
+    var p = [];
+    if (e.foto && e.foto.length) p.push("Foto");
+    if (e.video) p.push("Video");
+    if (e.stampa && e.stampa.length) p.push("Stampa");
+    if (!p.length) return "";
+    return p.length === 1 ? (p[0] === "Video" ? "Registrazione disponibile" : p[0]) : p.slice(0, -1).map(function (x, k) { return k ? x.toLowerCase() : x; }).join(", ") + " e " + p[p.length - 1].toLowerCase();
+  }
+  function afterBlock(e) {
+    var f = e.foto || [], st = e.stampa || [];
+    if (!f.length && !st.length) return "";
+    return '<div class="after"><h3 class="after__t">Com\'è andata</h3>' +
+      (f.length ? '<div class="after__foto">' + f.map(function (src, k) {
+        return '<a href="' + esc(src) + '" target="_blank" rel="noopener"><img src="' + esc(src) + '" alt="' + esc(e.titolo) + ", foto " + (k + 1) + '" loading="lazy"></a>';
+      }).join("") + "</div>" : "") +
+      (st.length ? '<p class="after__k">Sulla stampa</p><ul class="after__stampa">' + st.map(function (a) {
+        return '<li><a class="link" href="' + esc(a.link) + '" target="_blank" rel="noopener">' + esc(a.titolo || a.fonte) + "</a>" +
+          '<span>' + esc(a.fonte) + (a.data ? " · " + esc(dShort(a.data)) : "") + "</span></li>";
+      }).join("") + "</ul>" : "") + "</div>";
+  }
   function people(e) { return e.relatori && e.relatori.length ? "<ul>" + e.relatori.map(function (r) { return "<li>" + esc(r) + "</li>"; }).join("") + "</ul>" : ""; }
 
   $("#evNext").innerHTML = next.length ? next.map(function (e) {
@@ -275,9 +296,9 @@
     var list = yearSel === null ? past.slice(0, 2) : past.filter(function (e) { return yearSel === "tutti" || e.data.slice(0, 4) === yearSel; });
     $("#evPast").innerHTML = list.map(function (e) {
       return '<button type="button" class="pc" data-ev="' + e._id + '"><div class="pc__img">' +
-        (e.immagine ? '<img src="' + esc(e.immagine) + '" alt="" loading="lazy">' : genPoster(e)) + '</div><div class="pc__body">' +
+        (e.immagine ? '<img src="' + esc(e.immagine) + '" alt="" loading="lazy">' : e.foto && e.foto.length ? '<img class="is-foto" src="' + esc(e.foto[0]) + '" alt="" loading="lazy">' : genPoster(e)) + '</div><div class="pc__body">' +
         '<div class="pc__date">' + esc(dShort(e.data)) + (e.territorio ? " · " + esc(e.territorio) : "") + '</div><div class="pc__t">' + esc(e.titolo) + "</div>" +
-        (e.video ? '<div class="pc__p">Registrazione disponibile</div>' : "") + "</div></button>";
+        (afterLabel(e) ? '<div class="pc__p">' + afterLabel(e) + "</div>" : "") + "</div></button>";
     }).join("");
     $$("#evPast .pc").forEach(function (b) { b.addEventListener("click", function () { openEvent(b.getAttribute("data-ev")); }); });
   }
@@ -293,7 +314,7 @@
       "<dl><dt>Quando</dt><dd>" + esc(dLong(e.data)) + (e.ora ? ", ore " + esc(e.ora) : "") + "</dd>" + (e.luogo ? "<dt>Dove</dt><dd>" + esc(e.luogo) + "</dd>" : "") + "</dl>" +
       (e.relatori && e.relatori.length ? '<div class="ev" style="background:none;padding:0;display:block">' + people(e) + "</div>" : "") +
       (e.video ? '<div class="row-btn"><a class="btn btn--yellow" href="' + esc(e.video) + '" target="_blank" rel="noopener">Guarda la registrazione</a></div>' : "") +
-      "</div></div>", "evento-" + e.data, push);
+      "</div></div>" + afterBlock(e), "evento-" + e.data, push);
   }
 
   /* ---------- video (da data/video.js) ---------- */

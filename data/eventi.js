@@ -15,13 +15,20 @@
    - immagine    locandina in assets/eventi/ (facoltativa)
    - iscrizione  link per iscriversi (facoltativo)
    - video       link alla registrazione (facoltativo)
+   - foto        a evento passato, da 1 a 4 foto in assets/eventi/foto/
+                 (960 px di larghezza); compaiono nella scheda dell'evento,
+                 sotto «Com'è andata»; fra gli eventi passati resta la
+                 locandina (la prima foto la sostituisce solo se manca)
+   - stampa      articoli usciti: [{ fonte, data, titolo, link }]
+   Foto: relatori, tavolo, sala d'insieme; mai primi piani del pubblico
+   né minori riconoscibili (regola di Bombo del 4/12/2026).
    - pubblica    false per tenerlo nascosto (bozza)
    ========================================================== */
 window.RP_EVENTI = [
   {
     data: "2026-12-01", ora: "20:45",
     titolo: "Crescere insieme. Giovani, adulti e mondo digitale",
-    sottotitolo: "Un incontro pubblico sul disagio giovanile, sulla responsabilità educativa degli adulti e sull'educazione digitale. Ne ha scritto ilSaronno il 28 novembre.",
+    sottotitolo: "Un incontro pubblico sul disagio giovanile, sulla responsabilità educativa degli adulti e sull'educazione digitale.",
     territorio: "Saronno",
     luogo: "Auditorium Aldo Moro, viale Santuario 13, Saronno",
     relatori: [
@@ -41,7 +48,15 @@ window.RP_EVENTI = [
     immagine: "assets/eventi/2026-12-01-saronno.jpg",
     iscrizione: "https://docs.google.com/forms/d/e/1FAIpQLSfyTZSHg6xwxeVz_pekPNMRrbBSjJwzToASUicMYHApRFVeoQ/viewform"
 ,
-    video: "https://www.youtube.com/watch?v=Ks1vmf0U_mI"
+    video: "https://www.youtube.com/watch?v=Ks1vmf0U_mI",
+    foto: [
+      "assets/eventi/foto/2026-12-01-saronno-1.jpg",
+      "assets/eventi/foto/2026-12-01-saronno-2.jpg",
+      "assets/eventi/foto/2026-12-01-saronno-3.jpg"
+    ],
+    stampa: [
+      { fonte: "ilSaronno", data: "2026-11-28", titolo: "Disagio giovanile e responsabilità degli adulti: un incontro proposto da Rete Popolare", link: "https://ilsaronno.it/2026/11/28/disagio-giovanile-e-responsabilita-degli-adulti-un-incontro-proposto-da-rete-popolare/" }
+    ]
   },
   {
     data: "2026-11-24", ora: "21:00",

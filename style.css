@@ -176,6 +176,16 @@ p{margin:0 0 1em}
 .sheet dl{display:grid;grid-template-columns:auto 1fr;gap:6px 16px;margin:18px 0 22px;font-size:15px}
 .sheet dt{color:var(--mute)} .sheet dd{margin:0}
 .sheet .ev-poster{border-radius:14px;width:100%;height:auto}
+.after{margin-top:26px;padding-top:22px;border-top:1px solid var(--line)}
+.after__t{font-family:var(--display);font-weight:400;text-transform:uppercase;font-size:clamp(24px,3.4vw,32px);line-height:1;margin:0 0 14px}
+.after__foto{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px}
+.after__foto a{display:block;border-radius:12px;overflow:hidden;aspect-ratio:16/9;background:var(--ink)}
+.after__foto img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .2s}
+.after__foto a:hover img{transform:scale(1.03)}
+.after__k{font-size:13px;color:var(--yellow);font-weight:600;text-transform:uppercase;letter-spacing:.05em;margin:20px 0 6px}
+.after__stampa{list-style:none;margin:0;padding:0;display:grid;gap:8px;font-size:15px}
+.after__stampa li{display:flex;flex-wrap:wrap;gap:2px 12px;align-items:baseline}
+.after__stampa span{color:var(--mute);font-size:13.5px}
 
 /* ---------- eventi ---------- */
 .evnext{display:grid;gap:26px;margin-top:34px}
@@ -202,6 +212,7 @@ p{margin:0 0 1em}
 .pc:focus-visible{outline:3px solid var(--yellow)}
 .pc__img{aspect-ratio:4/5;overflow:hidden;background:var(--ink)}
 .pc__img img{width:100%;height:100%;object-fit:cover;object-position:top}
+.pc__img img.is-foto{object-position:center}
 .pc__body{padding:14px 16px 18px}
 .pc__date{font-size:13px;color:var(--yellow);font-weight:600;text-transform:uppercase;letter-spacing:.05em}
 .pc__t{font-family:var(--display);text-transform:uppercase;font-size:22px;line-height:1.05;margin-top:4px}
