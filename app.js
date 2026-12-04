@@ -274,7 +274,7 @@
         return '<a href="' + esc(src) + '" target="_blank" rel="noopener"><img src="' + esc(src) + '" alt="' + esc(e.titolo) + ", foto " + (k + 1) + '" loading="lazy"></a>';
       }).join("") + "</div>" : "") +
       (st.length ? '<p class="after__k">Sulla stampa</p><ul class="after__stampa">' + st.map(function (a) {
-        return '<li><a class="link" href="' + esc(a.link) + '" target="_blank" rel="noopener">' + esc(a.titolo || a.fonte) + "</a>" +
+        return '<li><a class="link" href="' + esc(a.link) + '" target="_blank" rel="noopener">' + esc(a.titolo || "Leggi l'articolo") + "</a>" +
           '<span>' + esc(a.fonte) + (a.data ? " · " + esc(dShort(a.data)) : "") + "</span></li>";
       }).join("") + "</ul>" : "") + "</div>";
   }

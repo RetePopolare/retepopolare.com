@@ -180,7 +180,7 @@ p{margin:0 0 1em}
 .after__t{font-family:var(--display);font-weight:400;text-transform:uppercase;font-size:clamp(24px,3.4vw,32px);line-height:1;margin:0 0 14px}
 .after__foto{display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:10px}
 .after__foto a{display:block;border-radius:12px;overflow:hidden;aspect-ratio:16/9;background:var(--ink)}
-.after__foto img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .2s}
+.after__foto img{width:100%;height:100%;object-fit:cover;object-position:center 35%;display:block;transition:transform .2s}
 .after__foto a:hover img{transform:scale(1.03)}
 .after__k{font-size:13px;color:var(--yellow);font-weight:600;text-transform:uppercase;letter-spacing:.05em;margin:20px 0 6px}
 .after__stampa{list-style:none;margin:0;padding:0;display:grid;gap:8px;font-size:15px}

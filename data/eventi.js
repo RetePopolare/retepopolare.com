@@ -73,12 +73,20 @@ window.RP_EVENTI = [
     immagine: "assets/eventi/2026-11-24-milano.jpg",
     iscrizione: "https://forms.gle/5NZw1YJVbdtVx4qC6"
 ,
-    video: "https://www.youtube.com/watch?v=PyXTLDoXdtA"
+    video: "https://www.youtube.com/watch?v=PyXTLDoXdtA",
+    foto: [
+      "assets/eventi/foto/2026-11-24-milano-1.jpg",
+      "assets/eventi/foto/2026-11-24-milano-2.jpg",
+      "assets/eventi/foto/2026-11-24-milano-3.jpg"
+    ],
+    stampa: [
+      { fonte: "Tempi", data: "2026-11-27", titolo: "E gli adulti cosa hanno da dire ai giovani?", link: "https://www.tempi.it/e-gli-adulti-cosa-hanno-da-dire-ai-giovani/" }
+    ]
   },
   {
     data: "2026-11-18", ora: "18:15",
     titolo: "Giovani: costruire invece di distruggere?",
-    sottotitolo: "Un confronto sul mondo dei giovani e sulle risposte che scuola, istituzioni e territorio possono dare. Ne ha scritto VareseNews il 19 novembre.",
+    sottotitolo: "Un confronto sul mondo dei giovani e sulle risposte che scuola, istituzioni e territorio possono dare.",
     territorio: "Varese",
     luogo: "Villa Recalcati, Sala Ambrosoli, piazza Libertà 1, Varese",
     relatori: [
@@ -90,7 +98,17 @@ window.RP_EVENTI = [
       "Modera Lucio Bergamaschi — giornalista"
     ],
     immagine: "assets/eventi/2026-11-18-varese.jpg",
-    iscrizione: "https://forms.gle/m6YhXJDAQoRFgi5M7"
+    iscrizione: "https://forms.gle/m6YhXJDAQoRFgi5M7",
+    foto: [
+      "assets/eventi/foto/2026-11-18-varese-1.jpg",
+      "assets/eventi/foto/2026-11-18-varese-2.jpg",
+      "assets/eventi/foto/2026-11-18-varese-3.jpg"
+    ],
+    stampa: [
+      { fonte: "VareseNews", data: "2026-11-19", titolo: "A Varese un dialogo tra generazioni per affrontare le fragilità dei ragazzi", link: "https://www.varesenews.it/2026/11/a-varese-un-dialogo-tra-generazioni-per-affrontare-le-fragilita-dei-ragazzi/2743687/" },
+      { fonte: "Informatore", data: "2026-11-22", link: "https://www.informatore.info/2026/11/22/a-varese-il-confronto-sul-disagio-giovanile-rilancia-il-valore-della-rete-a-villa-recalcati-lincontro-promosso-da-rete-popolare/" },
+      { fonte: "Prealpina", link: "https://www.prealpina.it/news/varese/578425/giovani-costruire-invece-di-distruggere-confronto-a-varese.html" }
+    ]
   },
   {
     data: "2026-11-13", ora: "21:00",
@@ -195,7 +213,11 @@ window.RP_EVENTI = [
       "Mauro Grimoldi — Istituto Don Gnocchi",
       "Introduce Adriano Corigliano · Modera Pietro Rubino"
     ],
-    immagine: "assets/eventi/2026-06-24-monza.jpg"
+    immagine: "assets/eventi/2026-06-24-monza.jpg",
+    foto: [
+      "assets/eventi/foto/2026-06-24-monza-1.jpg",
+      "assets/eventi/foto/2026-06-24-monza-2.jpg"
+    ]
   },
   {
     data: "2026-05-27", ora: "18:45",
@@ -217,7 +239,11 @@ window.RP_EVENTI = [
     titolo: "Preparare il terreno, seminare la politica",
     sottotitolo: "Rete Popolare al Meeting di Rimini.",
     territorio: "Rimini",
-    luogo: "Ristorante Sfoglia Matta, Meeting di Rimini"
+    luogo: "Ristorante Sfoglia Matta, Meeting di Rimini",
+    foto: [
+      "assets/eventi/foto/2025-08-24-rimini-1.jpg",
+      "assets/eventi/foto/2025-08-24-rimini-2.jpg"
+    ]
   },
   {
     data: "2025-02-22", ora: "09:30",
@@ -225,6 +251,10 @@ window.RP_EVENTI = [
     sottotitolo: "La prima Assemblea di Rete Popolare.",
     territorio: "Milano",
     luogo: "CAM Garibaldi, Chiostro Bramantesco, corso Garibaldi 27, Milano",
-    video: "https://www.youtube.com/watch?v=GOtb_xir2wI"
+    video: "https://www.youtube.com/watch?v=GOtb_xir2wI",
+    foto: [
+      "assets/eventi/foto/2025-02-22-milano-1.jpg",
+      "assets/eventi/foto/2025-02-22-milano-2.jpg"
+    ]
   }
 ];
