@@ -20,7 +20,7 @@
    - assemblea   data dell'Assemblea già convocata (AAAA-MM-GG)
    ========================================================== */
 window.RP_COORDINAMENTI = {
-  aggiornato: "2026-12-03",
+  aggiornato: "2026-12-06",
   elenco: [
     { id: "lombardia", livello: "R", nome: "Lombardia", geo: "Lombardia", stato: "eletto", eletto: "2026-11-02",
       coordinatore: { nome: "Pietro", cognome: "Rubino", ruolo: "Coordinatore", foto: "assets/coordinatori/lombardia.jpg" } },
@@ -35,6 +35,7 @@ window.RP_COORDINAMENTI = {
       coordinatore: { nome: "Angelo", cognome: "Mucci", ruolo: "Coordinatore", foto: "assets/coordinatori/marche.jpg" } },
     { id: "piemonte", livello: "R", nome: "Piemonte", geo: "Piemonte", stato: "eletto", eletto: "2026-11-10",
       coordinatore: { nome: "Lorenzo", cognome: "Ricco", ruolo: "Coordinatore", foto: "assets/coordinatori/piemonte.jpg" } },
+    { id: "puglia", livello: "R", nome: "Puglia", geo: "Puglia", stato: "costituzione" },
 
     { id: "milano-provincia", livello: "P", nome: "Provincia di Milano", geo: "Milano", stato: "eletto", eletto: "2026-11-12",
       coordinatore: { nome: "Tiziano", cognome: "De Luca", ruolo: "Coordinatore", foto: "assets/coordinatori/milano-provincia.jpg" } },
