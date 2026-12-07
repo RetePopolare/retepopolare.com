@@ -20,7 +20,7 @@
    - assemblea   data dell'Assemblea già convocata (AAAA-MM-GG)
    ========================================================== */
 window.RP_COORDINAMENTI = {
-  aggiornato: "2026-12-06",
+  aggiornato: "2026-12-07",
   elenco: [
     { id: "lombardia", livello: "R", nome: "Lombardia", geo: "Lombardia", stato: "eletto", eletto: "2026-11-02",
       coordinatore: { nome: "Pietro", cognome: "Rubino", ruolo: "Coordinatore", foto: "assets/coordinatori/lombardia.jpg" } },
@@ -28,9 +28,9 @@ window.RP_COORDINAMENTI = {
       coordinatore: { nome: "Alessandro", cognome: "Pompili", ruolo: "Coordinatore", foto: "assets/coordinatori/emilia-romagna.jpg" } },
     { id: "veneto", livello: "R", nome: "Veneto", geo: "Veneto", stato: "eletto", eletto: "2026-10-29",
       coordinatore: { nome: "David", cognome: "Suweis", ruolo: "Coordinatore", foto: "assets/coordinatori/veneto.jpg" } },
+    { id: "lazio", livello: "R", nome: "Lazio", geo: "Lazio", stato: "costituzione" },
     { id: "liguria", livello: "R", nome: "Liguria", geo: "Liguria", stato: "eletto", eletto: "2026-10-09",
       coordinatore: { nome: "Maurizio", cognome: "Petulicchio", ruolo: "Coordinatore", foto: "assets/coordinatori/liguria.jpg" } },
-    { id: "lazio", livello: "R", nome: "Lazio", geo: "Lazio", stato: "costituzione" },
     { id: "marche", livello: "R", nome: "Marche", geo: "Marche", stato: "eletto", eletto: "2026-11-17",
       coordinatore: { nome: "Angelo", cognome: "Mucci", ruolo: "Coordinatore", foto: "assets/coordinatori/marche.jpg" } },
     { id: "piemonte", livello: "R", nome: "Piemonte", geo: "Piemonte", stato: "eletto", eletto: "2026-11-10",
