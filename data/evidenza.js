@@ -17,12 +17,11 @@
    ========================================================== */
 window.RP_EVIDENZA = [
   {
-    dal: "2026-11-18", al: "2026-12-31",
-    etichetta: "Petizione · Bonus mamme",
-    titolo: "Firma anche tu",
-    testo: "Raccogliamo le firme a sostegno degli emendamenti al bonus mamme, perché nessuna madre con tre o più figli riceva meno di oggi. Bastano 30 secondi.",
-    bottone: { testo: "Firma la petizione", link: "https://forms.gle/dDHpY8NFya4AkyMU9" },
-    secondario: { testo: "Leggi il comunicato", link: "documenti/testi/2026-11-12-comunicato-bonus-mamme.pdf" },
-    immagine: "assets/evidenza/2026-11-petizione-bonus-mamme.jpg"
+    dal: "2026-12-04", al: "2027-01-31",
+    etichetta: "Convivenza nazionale · Bologna",
+    titolo: "Liberi, cioè al lavoro",
+    testo: "Sabato 30 e domenica 31 gennaio 2027 al Camplus Bononia di Bologna: due giorni insieme per una proposta politica contro la stanchezza dell'Occidente. Le iscrizioni sono aperte; il programma definitivo seguirà a breve.",
+    bottone: { testo: "Iscriviti", link: "https://rete-popolare.s2.yapla.com/it/event-135498" },
+    immagine: "assets/evidenza/2027-01-convivenza-bologna.jpg"
   }
 ];

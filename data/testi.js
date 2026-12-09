@@ -31,6 +31,12 @@ window.RP_TESTI = [
     link: "https://www.tempi.it/e-gli-adulti-cosa-hanno-da-dire-ai-giovani/"
   },
   {
+    data: "2026-11-18", tipo: "Petizione",
+    titolo: "Bonus mamme: firma anche tu",
+    sintesi: "Raccogliamo le firme a sostegno degli emendamenti al bonus mamme, perché nessuna madre con tre o più figli riceva meno di oggi. Bastano 30 secondi.",
+    link: "https://forms.gle/dDHpY8NFya4AkyMU9"
+  },
+  {
     data: "2026-11-18", tipo: "Articolo",
     titolo: "Bonus mamme, chi ha più figli non può essere chi perde",
     autore: "Filippo Campiotti", fonte: "Tempi",
