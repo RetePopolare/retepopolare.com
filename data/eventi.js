@@ -26,6 +26,15 @@
    ========================================================== */
 window.RP_EVENTI = [
   {
+    data: "2027-01-30",
+    titolo: "Liberi, cioè al lavoro",
+    sottotitolo: "Convivenza nazionale di Rete Popolare, sabato 30 e domenica 31 gennaio: una proposta politica contro la stanchezza dell'Occidente.",
+    territorio: "Bologna",
+    luogo: "Camplus Bononia, via Sante Vincenzi 49, Bologna",
+    immagine: "assets/eventi/2027-01-30-convivenza-bologna.jpg",
+    iscrizione: "https://rete-popolare.s2.yapla.com/it/event-135498"
+  },
+  {
     data: "2026-12-01", ora: "20:45",
     titolo: "Crescere insieme. Giovani, adulti e mondo digitale",
     sottotitolo: "Un incontro pubblico sul disagio giovanile, sulla responsabilità educativa degli adulti e sull'educazione digitale.",
