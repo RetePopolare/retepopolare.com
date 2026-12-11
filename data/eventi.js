@@ -35,6 +35,34 @@ window.RP_EVENTI = [
     iscrizione: "https://rete-popolare.s2.yapla.com/it/event-135498"
   },
   {
+    data: "2026-12-02", ora: "18:00",
+    titolo: "Cantiere Sanità fa tappa a Pavia",
+    sottotitolo: "Proposte e interventi per una sanità più efficiente: un confronto con i protagonisti della sanità della Provincia di Pavia.",
+    territorio: "Pavia",
+    luogo: "Teatro Martinetti, Garlasco (PV)",
+    relatori: [
+      "Saluti di Simone Molinari — Sindaco di Garlasco",
+      "Saluti di Ruggero Invernizzi — Sottosegretario regionale a Controlli, Patrimonio e Digitalizzazione",
+      "Il documento programmatico sulla sanità · Giuseppe Licata e Claudia Carzeri — Consiglieri regionali, Commissione Sanità",
+      "Lorella Cecconami — Direttore generale ATS Pavia",
+      "Andrea Frignani — Direttore generale ASST Pavia",
+      "Alessandro Venturi — Presidente della Fondazione IRCCS Policlinico San Matteo",
+      "Luigi Leone — Presidente UNEBA Provincia di Pavia",
+      "Claudio Lisi — Presidente dell'Ordine dei Medici di Pavia",
+      "Matteo Cosi — Presidente dell'Ordine delle Professioni infermieristiche di Pavia",
+      "Maurizio Niutta — Direttore generale ASP Pavia",
+      "Alessandro Rubino — Segretario provinciale FIMMG",
+      "Enrico Beltramelli — Presidente Federfarma Pavia",
+      "Modera Riccardo Invernizzi — Assessore di Garlasco"
+    ],
+    immagine: "assets/eventi/2026-12-02-garlasco.jpg",
+    foto: [
+      "assets/eventi/foto/2026-12-02-garlasco-1.jpg",
+      "assets/eventi/foto/2026-12-02-garlasco-2.jpg",
+      "assets/eventi/foto/2026-12-02-garlasco-3.jpg"
+    ]
+  },
+  {
     data: "2026-12-01", ora: "20:45",
     titolo: "Crescere insieme. Giovani, adulti e mondo digitale",
     sottotitolo: "Un incontro pubblico sul disagio giovanile, sulla responsabilità educativa degli adulti e sull'educazione digitale.",
