@@ -35,6 +35,20 @@ window.RP_EVENTI = [
     iscrizione: "https://rete-popolare.s2.yapla.com/it/event-135498"
   },
   {
+    data: "2026-12-20", ora: "21:00",
+    titolo: "È Natale (anche) in Terra Santa",
+    sottotitolo: "La pace si costruisce insieme: una serata online all'insegna della solidarietà e del dialogo.",
+    territorio: "Online",
+    luogo: "Evento online su Zoom",
+    relatori: [
+      "Pietro Rubino — Coordinatore di Rete Popolare Lombardia (introduce)",
+      "Federico Rossi — Curatore del podcast di Rete Popolare «La Stoccata»",
+      "Andrea Avveduto — Responsabile Comunicazione di Pro Terra Sancta"
+    ],
+    immagine: "assets/eventi/2026-12-20-natale-terra-santa.jpg",
+    iscrizione: "https://us02web.zoom.us/j/85677860516?pwd=arYe3BGbWDP20V9B4WaWLvnUCHu26E.1"
+  },
+  {
     data: "2026-12-02", ora: "18:00",
     titolo: "Cantiere Sanità fa tappa a Pavia",
     sottotitolo: "Proposte e interventi per una sanità più efficiente: un confronto con i protagonisti della sanità della Provincia di Pavia.",
