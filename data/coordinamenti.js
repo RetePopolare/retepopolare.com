@@ -20,7 +20,7 @@
    - assemblea   data dell'Assemblea già convocata (AAAA-MM-GG)
    ========================================================== */
 window.RP_COORDINAMENTI = {
-  aggiornato: "2026-12-07",
+  aggiornato: "2026-12-14",
   elenco: [
     { id: "lombardia", livello: "R", nome: "Lombardia", geo: "Lombardia", stato: "eletto", eletto: "2026-11-02",
       coordinatore: { nome: "Pietro", cognome: "Rubino", ruolo: "Coordinatore", foto: "assets/coordinatori/lombardia.jpg" } },
@@ -45,10 +45,10 @@ window.RP_COORDINAMENTI = {
       coordinatore: { nome: "Eugenio", cognome: "Rossotti", ruolo: "Coordinatore", foto: "assets/coordinatori/varese.jpg" } },
     { id: "padova", livello: "P", nome: "Padova", geo: "Padova", stato: "eletto", eletto: "2026-11-04",
       coordinatore: { nome: "Matteo", cognome: "Daverio", ruolo: "Coordinatore", foto: "assets/coordinatori/padova.jpg" } },
-    { id: "bergamo", livello: "P", nome: "Bergamo", geo: "Bergamo", stato: "eletto", eletto: "2026-11-06",
-      coordinatore: { nome: "Stefano", cognome: "Vismara", ruolo: "Coordinatore", foto: "assets/coordinatori/bergamo.jpg" } },
     { id: "lecco", livello: "P", nome: "Lecco", geo: "Lecco", stato: "eletto", eletto: "2026-11-04",
       coordinatore: { nome: "Dario", cognome: "Perego", ruolo: "Coordinatore", foto: "assets/coordinatori/lecco.jpg" } },
+    { id: "bergamo", livello: "P", nome: "Bergamo", geo: "Bergamo", stato: "eletto", eletto: "2026-11-06",
+      coordinatore: { nome: "Stefano", cognome: "Vismara", ruolo: "Coordinatore", foto: "assets/coordinatori/bergamo.jpg" } },
     { id: "como", livello: "P", nome: "Como", geo: "Como", stato: "eletto", eletto: "2026-11-11",
       coordinatore: { nome: "Mario", cognome: "Gorla", ruolo: "Coordinatore", foto: "assets/coordinatori/como.jpg" } },
 
