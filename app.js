@@ -210,17 +210,22 @@
     });
   }
     var FULL = [0, 0, 900, 1172];
+  /* Nord = regioni settentrionali (fino all'Emilia-Romagna e alla Liguria), Centro-Sud = il resto:
+     si decide dal centro della figura sulla carta (y < 330, circa 43,9° di latitudine). */
+  function isNord(c) { var n = nodes[c.id]; if (!n) return false; var b = n.getBBox(); return b.y + b.height / 2 < 330; }
   function setView(v) {
-    var vb = v === "ita" ? FULL : v === "lom" ? bboxAll(function (c) { return c.livello !== "R" && LOMB[c.geo]; }, 10) : bboxAll();
+    var vb = v === "ita" ? FULL : v === "lom" ? bboxAll(function (c) { return c.livello !== "R" && LOMB[c.geo]; }, 10)
+      : v === "sud" ? bboxAll(function (c) { return !isNord(c); }) : bboxAll(isNord);
     svg.setAttribute("viewBox", vb.join(" "));
     var k = vb[2] / 900;
     labels(v === "ita" ? 15 : Math.max(4.5, vb[2] / (v === "lom" ? 46 : 52)), v);
     $$("#gC circle").forEach(function (c) { c.setAttribute("r", v === "ita" ? 5 : Math.max(2, 6.5 * k)); c.setAttribute("stroke-width", v === "ita" ? 1.6 : Math.max(.6, 2 * k)); });
     $$("#gLines path, #gR path, #gP path").forEach(function (l) { l.style.strokeWidth = v === "ita" ? "" : v === "lom" ? .4 : .8; });
-    [["vLom", "lom"], ["vNord", "nord"], ["vIta", "ita"]].forEach(function (b) { $("#" + b[0]).setAttribute("aria-pressed", v === b[1]); });
+    [["vLom", "lom"], ["vNord", "nord"], ["vSud", "sud"], ["vIta", "ita"]].forEach(function (b) { $("#" + b[0]).setAttribute("aria-pressed", v === b[1]); });
   }
   $("#vLom").onclick = function () { setView("lom"); };
   $("#vNord").onclick = function () { setView("nord"); };
+  $("#vSud").onclick = function () { setView("sud"); };
   $("#vIta").onclick = function () { setView("ita"); };
   setView("nord");
 
