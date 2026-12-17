@@ -20,7 +20,7 @@
    - assemblea   data dell'Assemblea già convocata (AAAA-MM-GG)
    ========================================================== */
 window.RP_COORDINAMENTI = {
-  aggiornato: "2026-12-14",
+  aggiornato: "2026-12-16",
   elenco: [
     { id: "lombardia", livello: "R", nome: "Lombardia", geo: "Lombardia", stato: "eletto", eletto: "2026-11-02",
       coordinatore: { nome: "Pietro", cognome: "Rubino", ruolo: "Coordinatore", foto: "assets/coordinatori/lombardia.jpg" } },
@@ -31,10 +31,11 @@ window.RP_COORDINAMENTI = {
     { id: "lazio", livello: "R", nome: "Lazio", geo: "Lazio", stato: "costituzione" },
     { id: "liguria", livello: "R", nome: "Liguria", geo: "Liguria", stato: "eletto", eletto: "2026-10-09",
       coordinatore: { nome: "Maurizio", cognome: "Petulicchio", ruolo: "Coordinatore", foto: "assets/coordinatori/liguria.jpg" } },
-    { id: "marche", livello: "R", nome: "Marche", geo: "Marche", stato: "eletto", eletto: "2026-11-17",
-      coordinatore: { nome: "Angelo", cognome: "Mucci", ruolo: "Coordinatore", foto: "assets/coordinatori/marche.jpg" } },
     { id: "piemonte", livello: "R", nome: "Piemonte", geo: "Piemonte", stato: "eletto", eletto: "2026-11-10",
       coordinatore: { nome: "Lorenzo", cognome: "Ricco", ruolo: "Coordinatore", foto: "assets/coordinatori/piemonte.jpg" } },
+    { id: "calabria", livello: "R", nome: "Calabria", geo: "Calabria", stato: "costituzione" },
+    { id: "marche", livello: "R", nome: "Marche", geo: "Marche", stato: "eletto", eletto: "2026-11-17",
+      coordinatore: { nome: "Angelo", cognome: "Mucci", ruolo: "Coordinatore", foto: "assets/coordinatori/marche.jpg" } },
     { id: "puglia", livello: "R", nome: "Puglia", geo: "Puglia", stato: "costituzione" },
 
     { id: "milano-provincia", livello: "P", nome: "Provincia di Milano", geo: "Milano", stato: "eletto", eletto: "2026-11-12",
