@@ -46,7 +46,8 @@ window.RP_EVENTI = [
       "Andrea Avveduto — Responsabile Comunicazione di Pro Terra Sancta"
     ],
     immagine: "assets/eventi/2026-12-20-natale-terra-santa.jpg",
-    iscrizione: "https://us02web.zoom.us/j/85677860516?pwd=arYe3BGbWDP20V9B4WaWLvnUCHu26E.1"
+    iscrizione: "https://us02web.zoom.us/j/85677860516?pwd=arYe3BGbWDP20V9B4WaWLvnUCHu26E.1",
+    video: "https://www.youtube.com/watch?v=aP83sQYDcwc"
   },
   {
     data: "2026-12-02", ora: "18:00",
