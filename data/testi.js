@@ -17,6 +17,20 @@
    ========================================================== */
 window.RP_TESTI = [
   {
+    data: "2026-12-22", tipo: "Articolo",
+    titolo: "Alle famiglie servono regole stabili, non nuovi bonus",
+    autore: "Filippo Campiotti", fonte: "il Sussidiario",
+    sintesi: "Dopo la correzione del governo al bonus mamme, l'appello di Rete Popolare: meno tasse sul lavoro e regole che durino, invece di un bonus nuovo a ogni manovra.",
+    link: "https://www.ilsussidiario.net/news/bonus-mamme-e-liberta-alle-famiglie-servono-regole-stabili-non-nuovi-bonus/3033003/"
+  },
+  {
+    data: "2026-12-22", tipo: "Articolo",
+    titolo: "Vietare il conto comune non libera le donne (e complica la vita alle famiglie)",
+    autore: "Deborah Giovanati", fonte: "Tempi",
+    sintesi: "Per contrastare la violenza economica l'emendamento Bonetti vieta di accreditare lo stipendio su un conto cointestato: una regola che pesa sulle coppie senza aiutare davvero le vittime. Meglio lasciare libertà di scelta.",
+    link: "https://www.tempi.it/vietare-il-conto-comune-non-libera-le-donne-e-complica-la-vita-alle-famiglie/"
+  },
+  {
     data: "2026-12-02", tipo: "Articolo",
     titolo: "Inverno demografico, non si presenta il conto a chi costruisce il futuro",
     autore: "Filippo Campiotti", fonte: "Il Riformista",
